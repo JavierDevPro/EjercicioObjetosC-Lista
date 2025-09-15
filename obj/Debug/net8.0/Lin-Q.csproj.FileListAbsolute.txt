@@ -1,0 +1,14 @@
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/Lin-Q.GeneratedMSBuildEditorConfig.editorconfig
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/Lin-Q.AssemblyInfoInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/Lin-Q.AssemblyInfo.cs
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/Lin-Q.csproj.CoreCompileInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/bin/Debug/net8.0/Lin-Q
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/bin/Debug/net8.0/Lin-Q.deps.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/bin/Debug/net8.0/Lin-Q.runtimeconfig.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/bin/Debug/net8.0/Lin-Q.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/bin/Debug/net8.0/Lin-Q.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/Lin-Q.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/refint/Lin-Q.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/Lin-Q.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/Lin-Q.genruntimeconfig.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS2D1/Objetos1/Lin-Q/obj/Debug/net8.0/ref/Lin-Q.dll
